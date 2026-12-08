@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+backend/.env
+frontend/.env
+*.log
+24CS088_SetB_Report.pdf
