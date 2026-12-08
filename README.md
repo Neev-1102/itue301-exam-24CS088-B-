@@ -2,7 +2,7 @@
 
 **Course:** ITUE301 — Advanced Web Development Frameworks (Set B)  
 **Student ID:** 24CS088 · **Batch:** B  
-**GitHub:** https://github.com/Neev-1102/itue301-exam-24cs088-B
+**GitHub:** https://github.com/Neev-1102/itue301-exam-24CS088-B-
 
 ---
 
